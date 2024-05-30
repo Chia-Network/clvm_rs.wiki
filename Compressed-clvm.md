@@ -3,7 +3,7 @@ CLVM compression works roughly like this:
 * Given a clvm tree, calculate the sha256tree hash for each node.
 * Start to serialize.
 * At each node to be serialized, check to see if it's been serialized by looking at the sha256tree cache.
-* If in the cache, check to see if it's shorter to serialize by memoizing. If the regular serialization is longer than a few bytes, memoizing is usually better. Write a 0xfe byte followed by a path in the partial-serialization tree to the previously serialized clvm.
+* If in the cache, check to see if it's shorter to serialize by memoizing. If the regular serialization is longer than a few bytes, memoizing is usually better. Write a `0xfe` byte followed by a path in the partial-serialization tree to the previously serialized clvm.
 * Otherwise, serialize the old way.
 * Repeat until done.
 
