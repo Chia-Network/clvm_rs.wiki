@@ -10,3 +10,5 @@ CLVM compression works roughly like this:
 Implementation:
 
 https://github.com/Chia-Network/clvm_rs/blob/main/src/serde/ser_br.rs#L28
+
+See also https://gist.github.com/richardkiss/86f8ba4a04f4eb6b44234f014daa3d31
