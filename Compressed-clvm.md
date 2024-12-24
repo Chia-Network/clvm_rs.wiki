@@ -12,3 +12,5 @@ Implementation:
 https://github.com/Chia-Network/clvm_rs/blob/main/src/serde/ser_br.rs#L28
 
 See also https://gist.github.com/richardkiss/86f8ba4a04f4eb6b44234f014daa3d31
+
+See also https://gist.github.com/richardkiss/61ad9a63050b6fa64caea6ea82033a66
